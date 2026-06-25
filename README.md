@@ -9,4 +9,4 @@
 3. Выполните команду:
 
 ```bash
-python main.py
+python projecta.py
