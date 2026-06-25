@@ -1,0 +1,88 @@
+{
+  "kz": {
+    "menu": {
+      "1": "Мен туралы",
+      "2": "Менің мақсатым",
+      "3": "IT саласына келу жолым",
+      "4": "Менің менторым",
+      "5": "А нүктесінен Б нүктесіне",
+      "6": "Хобби және қызығушылықтар",
+      "7": "Үздік жұмыстарым",
+      "8": "GitHub"
+    },
+
+    "about": "Менің есімім Айжан. Мен 2010 жылдың 25 мамырында Тараз қаласында дүниеге келдім. Биыл 10-сыныпты аяқтадым. Қазіргі уақытта ағылшын тілін оқып, университетке түсуге дайындалып жүрмін.",
+
+    "goal": "Менің программалауға келгендегі мақсатым — жақсы маман болу және өз білімімді тереңдету. Мен IT маманы болғым келеді. Себебі бұл сала маған қызықты әрі болашағы зор. Профориентологпен бірге тест тапсырған кезде маған ең қолайлы мамандық ретінде IT саласы ұсынылды. Сол кезден бастап осы бағытта дамуды шештім.",
+
+    "it_story": "Менің анам мен інім IT форумға барып, CAP Education мектебі туралы білді. Үйге келгеннен кейін мектептің мүмкіндіктері мен нәтижелерін талқыладық. Содан кейін мен Python курсына жазылып, бағдарламалауды үйрене бастадым.",
+
+    "mentor": "Диана — CAP Education мектебіндегі бағдарламалау бойынша ментор. Сонымен қатар платформалардың backend-логикасын дамытуға бағытталған әзірлеуші ретінде жұмыс істейді. Ол оқушыларын өте жақсы көреді және әрқашан қолдау көрсетеді.",
+
+    "progress": "А нүктесі: CAP Education мектебіне келген кезде мен тек print және input функцияларын ғана білетінмін.\n\nБ нүктесі: Қазір өз бетімше бағдарламалар мен ойындар жасай аламын. Кодты оқып, оның не істейтінін түсінемін және қателерді тауып, түзете аламын.",
+
+    "hobbies": "Мен шахматпен 3 жылдан бері айналысамын. Жетістіктерім: әйелдер арасындағы Жамбыл облысының чемпионымын, жыл сайын Қазақстан Республикасының чемпионаттарына қатысамын. Рапид, блиц және классика бойынша FIDE рейтингім бар. Сонымен қатар менде 1-разряд бар.",
+
+    "works": "1. Dino ойыны — Python тілінде жасалған ойын.\n\n2. Telegram бот — су ішуді еске салып тұратын бот.",
+
+    "github": "https://github.com/niiazbekovaa"
+  },
+
+  "ru": {
+    "menu": {
+      "1": "Обо мне",
+      "2": "Моя цель",
+      "3": "Как я пришла в IT",
+      "4": "Мой ментор",
+      "5": "Точка А → Точка Б",
+      "6": "Хобби и интересы",
+      "7": "Мои лучшие работы",
+      "8": "GitHub"
+    },
+
+    "about": "Меня зовут Айжан. Я родилась 25 мая 2010 года в городе Тараз. В этом году окончила 10 класс. Сейчас изучаю английский язык и готовлюсь к поступлению в университет.",
+
+    "goal": "Моя цель в программировании — стать хорошим специалистом и углубить свои знания. Я хочу работать в сфере IT. После прохождения профориентационного тестирования мне рекомендовали именно эту сферу как наиболее подходящую, поэтому я решила развиваться в этом направлении.",
+
+    "it_story": "Моя мама и младший брат посетили IT-форум, где узнали о школе CAP Education. После обсуждения возможностей обучения я записалась на курс Python и начала изучать программирование.",
+
+    "mentor": "Диана — ментор по программированию в школе CAP Education. Также она работает разработчиком backend-логики различных платформ. Она очень любит своих учеников и всегда помогает им развиваться.",
+
+    "progress": "Точка А: когда я пришла в школу, я знала только функции print и input.\n\nТочка Б: сейчас я умею создавать программы и игры, читать чужой код, понимать его работу и находить ошибки.",
+
+    "hobbies": "Я занимаюсь шахматами уже 3 года. Являюсь чемпионкой Жамбылской области среди девушек, ежегодно участвую в чемпионатах Казахстана. Имею рейтинг FIDE по рапиду, блицу и классике, а также 1 разряд.",
+
+    "works": "1. Игра Dino — игра, созданная на Python.\n\n2. Telegram-бот — бот, напоминающий пить воду.",
+
+    "github": "https://github.com/niiazbekovaa"
+  },
+
+  "en": {
+    "menu": {
+      "1": "About Me",
+      "2": "My Goal",
+      "3": "How I Came to IT",
+      "4": "My Mentor",
+      "5": "Point A → Point B",
+      "6": "Hobbies and Interests",
+      "7": "My Best Projects",
+      "8": "GitHub"
+    },
+
+    "about": "My name is Aizhan. I was born on May 25, 2010, in Taraz. This year I finished the 10th grade. Currently, I am studying English and preparing for university admission.",
+
+    "goal": "My goal in programming is to become a skilled professional and deepen my knowledge. After taking a career guidance test, IT was identified as the most suitable field for me, which motivated me to pursue this path.",
+
+    "it_story": "My mother and younger brother attended an IT forum where they learned about CAP Education. After discussing its opportunities and results, I enrolled in the Python course and started learning programming.",
+
+    "mentor": "Diana is a programming mentor at CAP Education. She also works as a backend developer focused on platform logic. She truly cares about her students and helps them grow.",
+
+    "progress": "Point A: When I joined the school, I only knew the print and input functions.\n\nPoint B: Now I can create programs and games, understand existing code, and find and fix errors.",
+
+    "hobbies": "I have been playing chess for three years. I am the Zhambyl Region girls' champion, participate in the Kazakhstan Championships every year, have FIDE ratings in rapid, blitz, and classical chess, and hold a first-category sports rank.",
+
+    "works": "1. Dino Game — a game developed in Python.\n\n2. Telegram Bot — a bot that reminds users to drink water.",
+
+    "github": "https://github.com/niiazbekovaa"
+  }
+}
