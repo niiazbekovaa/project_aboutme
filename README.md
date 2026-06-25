@@ -9,4 +9,5 @@
 3. Выполните команду:
 
 ```bash
+
 python projecta.py
